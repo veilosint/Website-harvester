@@ -28,8 +28,7 @@ BLOCK_STOP = 3                                         # give up on a site after
 
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["GET", "POST"], allow_headers=["*"])
 
-DEFAULT_NAMES = ["bear", "admin", "test", "john", "alex", "mike", "david", "chris", "sam", "max",
-                 "ryan", "jake", "kevin", "mark", "dave", "tom", "jack", "sara", "anna", "emma"]
+DEFAULT_NAMES = ["bear", "john", "test", "admin", "system"]
 
 CF_MARKERS = ("just a moment...", "cf-browser-verification", "attention required! | cloudflare",
               "enable javascript and cookies to continue", "_cf_chl_opt")
